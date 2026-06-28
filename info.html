@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+    
+
+<head>
+  <link rel="stylesheet" href="hh.css">
+
+    <link rel="icon" type="image/x-icon" href="qb.jpg">
+    <meta charset="UTF-8">
+    <title>informations</title>
+</head>
+<link rel="stylesheet" href="styl.css">
+
+<style>
+
+
+.buttons-container {
+  display: flex; /* Use flexbox to place buttons in a row */
+  justify-content: center; /* Center the buttons horizontally */
+  margin-top: px;
+}
+    .button-64 {
+  margin-right: 50px;
+  margin-left: 50px;
+  min-width: 196px;
+  margin-top: 50px;
+  background-image: linear-gradient(144deg,rgb(179, 146, 26), #e4de1b 50%,#9ee721);
+  border: 0;
+  border-radius: 8px;
+  box-shadow: rgba(151, 65, 252, 0.2) 0 15px 30px -5px;
+  box-sizing: border-box;
+  color: #ffffff;
+  display: flex;
+  font-family: Phantomsans, sans-serif;
+  font-size: 2022px;
+  justify-content: center;
+  line-height: 1em;
+  max-width: 100%;
+  min-width: 140px;
+  padding: 3px;
+  text-decoration: none;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.button-64:active,
+.button-64:hover {
+  color: #000000;
+  outline: 0;
+}
+
+.button-64 span {
+  background-color: rgb(0, 0, 0);
+  padding: 15px 24px;
+  border-radius: 6px;
+  width: 100%;
+  height: 45%;
+  transition: 300ms;
+}
+
+.button-64:hover span {
+  background: none;
+}
+
+@media (min-width: 768px) {
+  .button-64 {
+    font-size: 24px;
+    min-width: 196px;
+  }
+}
+li{
+    
+    text-decoration: none;
+    display: inline;
+    padding: 50px;
+}
+
+.phone-input {
+      display: flex;
+    }
+
+.phone-input input {
+      flex: 1;
+      margin: 5px;
+      padding: 10px;
+      font-size: 16px;}
+.form__group {
+        font-size: larger;
+    margin-left: 300px;
+    position: relative;
+    padding: 15px 0 0;
+    margin-top: 10px;
+    width: 50%;
+}
+.form__fieldd {
+    
+    font-family: inherit;
+    width: 50px;
+    border: 0;
+    border-bottom:  2px solid #000000;
+    border-right:  2px solid #000000;
+    outline: 0;
+    font-size: 1000px;
+    color: #000000;
+    padding: 7px 0;
+    background: transparent;
+    transition: border-color 0.2s;
+}
+
+.form__field {
+  
+
+    font-family: inherit;
+    width: 100%;
+    border: 0;
+    border-bottom: 2px solid #000000;
+    border-right:  2px solid #000000;
+    outline: 0;
+    font-size: 1.3rem;
+    color: #000000;
+    padding: 7px 0;
+    background: transparent;
+    transition: border-color 0.2s;
+}
+.form__field::placeholder {
+    color: transparent;
+}
+.form__field:placeholder-shown ~ .form__label {
+    font-size: 1.3rem;
+    cursor: text;
+    top: 20px;
+}
+.form__label {
+    position: absolute;
+    top: 0;
+    display: block;
+    transition: 0.2s;
+    font-size: 1rem;
+    color: #9daa11;
+}
+.form__field:focus {
+    padding-bottom: 6px;
+    font-weight: 700;
+    border-width: 3px;
+    border-image: linear-gradient(to right, #d6cf09, #000000);
+    border-image-slice: 1;
+}
+.form__field:focus ~ .form__label {
+    position: absolute;
+    top: 0;
+    display: block;
+    transition: 0.2s;
+    font-size: 1rem;
+    color: #000000;
+    font-weight: 700;
+}
+/* reset input */
+.form__field:required, .form__field:invalid {
+    box-shadow: none;
+}
+  
+</style>
+<body> 
+  <!--
+<header>
+  
+  
+  
+ 
+  
+  <div class="wrapper">
+    <div class="link_wrapper">
+      <a href="info.html">Signature</a>
+      <div class="icon">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 268.832 268.832">
+          <path d="M265.17 125.577l-80-80c-4.88-4.88-12.796-4.88-17.677 0-4.882 4.882-4.882 12.796 0 17.678l58.66 58.66H12.5c-6.903 0-12.5 5.598-12.5 12.5 0 6.903 5.597 12.5 12.5 12.5h213.654l-58.66 58.662c-4.88 4.882-4.88 12.796 0 17.678 2.44 2.44 5.64 3.66 8.84 3.66s6.398-1.22 8.84-3.66l79.997-80c4.883-4.882 4.883-12.796 0-17.678z"/>
+        </svg>
+      </div>
+    </div>
+    
+  </div>
+  
+  
+    <div class="wwrapper">
+    <div class="link_wrapper">
+      <a style="font-size: larger; font-family: georgia;" href="users.php">utilisateurs</a>
+      <div class="icon">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 268.832 268.832">
+          <path d="M265.17 125.577l-80-80c-4.88-4.88-12.796-4.88-17.677 0-4.882 4.882-4.882 12.796 0 17.678l58.66 58.66H12.5c-6.903 0-12.5 5.598-12.5 12.5 0 6.903 5.597 12.5 12.5 12.5h213.654l-58.66 58.662c-4.88 4.882-4.88 12.796 0 17.678 2.44 2.44 5.64 3.66 8.84 3.66s6.398-1.22 8.84-3.66l79.997-80c4.883-4.882 4.883-12.796 0-17.678z"/>
+        </svg>
+      </div>
+    </div>
+    
+  </div></header>
+  -->
+  <br>
+<script>
+    function handleInput(input, prevInputId, nextInputId) {
+      const currentValue = input.value;
+
+      // Check if the input value is empty
+      if (currentValue === '') {
+        // Focus on the previous input field if it exists and is not empty
+        if (prevInputId) {
+          const prevInput = document.getElementById(prevInputId);
+          if (prevInput && prevInput.value !== '') {
+            prevInput.focus();
+            return;
+          }
+        }
+      }
+
+      if (input.selectionStart === 0 && input.selectionEnd === 0) {
+
+        if (prevInputId) {
+          const prevInput = document.getElementById(prevInputId);
+          if (prevInput) {
+            prevInput.focus();
+            return;
+          }
+        }
+      }
+
+      // Allow for deleting characters by moving to the next input field
+      const maxLength = parseInt(input.getAttribute('maxlength'));
+      if (currentValue.length >= maxLength) {
+        // Focus on the next input field if it exists
+        if (nextInputId) {
+          const nextInput = document.getElementById(nextInputId);
+          if (nextInput) {
+            nextInput.focus();
+          }
+        }
+      }
+    }
+  
+
+
+
+
+
+
+function limiterNombre(input) {
+    const maxLength = 30;
+  
+    var bg=input.replace(/\D/g, "");
+
+    if (input.value.length > maxLength) {
+      input.value = input.value.slice(0, maxLength);
+    }
+  }
+  </script>
+  
+
+    <form action="index2.php" style="text-align: center;" method="post">
+
+
+
+        <h1 style="font-family: georgia; margin-top: 0px;"  >récuperation des informations</h1><br><br>
+        
+        <div class="form__group field">
+
+            <input type="text" class="form__field" placeholder="Nom" name="nom" id='nom' required />
+            <label style="font-family: georgia;" for="nom" class="form__label">Nom</label></div>
+
+        <div class="form__group field">
+
+            <input type="email" class="form__field" placeholder="Email" name="email" id='email' required />
+            <label style="font-family: georgia;" for="email" class="form__label">Email</label></div>
+
+        <div class="form__group field">
+
+            <input type="text" class="form__field" placeholder="Fonction" name="fct" id='fct' required />
+            <label style="font-family: georgia;" for="fct" class="form__label">Fonction</label></div><br>
+            
+            <div class="form__group field">
+
+
+                <div  class="phone-input">
+                    <input  class="form__fieldd" maxlength="4" name="tcountry-code" id="country-code" oninput="handleInput(this, 'country-code', 'first-part')" required type="number" disabled placeholder="+212" oninput="moveFocus(this, 4)" />
+                    <input class="form__fieldd" maxlength="3" name="tfirst-part" id="first-part" required type="number" oninput="handleInput(this, 'country-code', 'second-part')" oninput="moveFocus(this, 3)" />
+                    <input class="form__fieldd" maxlength="3" name="tsecond-part" id="second-part" required type="number" oninput="handleInput(this, 'first-part', 'third-part')" oninput="moveFocus(this, 3)" />
+                    <input class="form__fieldd" maxlength="3" name="tthird-part" id="third-part" required type="text" oninput="handleInput(this, 'second-part', '')" oninput="limiterNombre(this)" />
+                  </div>
+                <label style="font-size: 20px; font-family: georgia;" for="name"  class="form__label">Téléphone</label></div><br>
+
+
+                <div class="form__group field">
+                <div class="phone-input">
+                    <input class="form__fieldd" maxlength="4" name="mcountry-code" id="mcountry-code" required type="number" oninput="handleInput(this, 'mcountry-code', 'mfirst-part')" disabled placeholder="+212" oninput="moveFocus(this, 4)" />
+                    <input class="form__fieldd" maxlength="3" name="mfirst-part" id="mfirst-part" required type="number" oninput="handleInput(this, 'mcountry-code', 'msecond-part')" oninput="moveFocus(this, 3)" />
+                    <input class="form__fieldd" maxlength="3" name="msecond-part" id="msecond-part" required type="number" oninput="handleInput(this, 'mfirst-part', 'mthird-part')" oninput="moveFocus(this, 3)" />
+                    <input class="form__fieldd" maxlength="3" name="mthird-part" id="mthird-part" required type="text" oninput="handleInput(this, 'msecond-part', '')" oninput="limiterNombre(this)" />
+                  </div>
+                <label style="font-size: 20px; font-family: georgia;" for="name"  class="form__label">Mobile</label></div>
+
+
+
+        <div class="buttons-container">
+<button type="submit" class="button-64" role="button"><span style="font-size: 30px; font-family: georgia;"  class="text">Confirmer</span></button>
+<button type="reset" class="button-64" role="button"><span style="font-size: 30px; font-family: georgia;" class="text">Effacer tout</span></button>
+        </div><br><br>
+                    </form>
+</body>
+</html>
